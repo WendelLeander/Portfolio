@@ -1,53 +1,61 @@
 # Wendel Walter A. Leander
 
-📍 MJC Road, Santa Cruz, Manila 1008, Philippines
-📞 +639289155600
-✉️ [wendel_leander@dlsu.edu.ph](mailto:wendel_leander@dlsu.edu.ph)
-💼 [LinkedIn](http://www.linkedin.com/in/wendel-walter-leander) · 🐈‍⬛ [GitHub](https://github.com/WendelLeander/Portfolio)
+⚲ Manila, Philippines | 🕻 +639289155600 | ✉ [wendelwalterleander@gmail.com](mailto:wendelwalterleander@gmail.com)\
+💼 [linkedin.com/in/wendel-walter-leander](https://www.linkedin.com/in/wendel-walter-leander) | 🐈‍⬛ [github.com/WendelLeander/Portfolio](https://github.com/WendelLeander/Portfolio)
 
 ---
 
 ## Professional Summary
 
-Motivated Computer Science undergraduate majoring in Network and Information Security at De La Salle University, with hands-on experience in network programming, digital forensics, and phishing detection research. Equipped with strong foundations in log analysis, network traffic monitoring, and Python-based security tooling through academic projects and CTF competitions. Eager to apply analytical and problem-solving skills as an entry-level cybersecurity intern, particularly in SOC and blue team roles.
+Computer Science undergraduate majoring in Network and Information Security at De La Salle University, with hands-on blue-team experience from international CTF competitions (SOC simulation, threat hunting, OSINT, and log, memory, network, and disk forensics) and academic security projects in log analysis, forensic tooling, and phishing detection research. Officer of the DLSU Information Security Organization. Seeking an IT or cybersecurity internship, particularly in SOC and blue-team roles.
 
 ## Education
 
-### De La Salle University – Manila
-*September 2023 – Present*
+**De La Salle University – Manila** | *Expected Graduation: October 2027*\
+Bachelor of Science in Computer Science, Major in Network and Information Security • 4th Year (A.Y. 2026–2027)\
+**Thesis:** Obfuscation-Aware Feature Engineering for Evasion-Heavy Phishing URL Detection\
+**Honors & Awards:** First Honor Dean’s Lister (A.Y. 2023–2024 Term 2; A.Y. 2025–2026 Terms 2 & 3); Second Honor Dean’s Lister (A.Y. 2023–2024 Term 3; A.Y. 2024–2025 Terms 1–3); DOST SEI Scholar
 
-Bachelor of Science in Computer Science, Major in Network and Information Security
-4th Year Undergraduate (A.Y. 2026–2027)
+## Technical Skills
 
-- **Thesis:** Obfuscation-Aware Feature Engineering for Evasion-Heavy Phishing URL Detection
-- **Honors & Awards:**
-  - First Honor Dean's Lister (A.Y. 2023–2024 Term 2; A.Y. 2025–2026 Terms 2 & 3)
-  - Second Honor Dean's Lister (A.Y. 2023–2024 Term 3; A.Y. 2024–2025 Terms 1–3)
-  - Department of Science and Technology (DOST) SEI Scholar
+- **Security Monitoring & Analysis:** Splunk Enterprise (SIEM), Windows event log (evtx) analysis, syslog parsing, threat hunting, OSINT
+- **Digital Forensics:** Volatility 3, Sleuth Kit, Ghidra, Speakeasy, YARA, Windows registry forensics, mobile and file forensics
+- **Networking:** Wireshark, packet capture analysis, TCP/IP, UDP, ICMP, SIP/RTP, raw sockets, VMware Workstation
+- **Risk & Threat Modeling:** OWASP Threat Dragon, data-flow and trust-boundary modeling, MSME risk assessment
+- **Programming:** Python, C, Java, Bash, Assembly, JavaScript, HTML, CSS; MySQL, MongoDB; Git; Windows, Linux
 
-### Aurora National Science High School
-*September 2021 – July 2023*
+## CTF Competitions
 
-Senior High School, STEM Strand • Graduated with Honors • Special Award in Science
+**CSCTF 2026: Total Warfare** – Chronos Security (Seniors Division, Team ISO) | *November 2026*
+- Primarily solved OSINT challenges, along with mobile, network, and file forensics challenges, in a 48-hour international CTF simulating real-world attacks on energy, telecom, healthcare, finance, and defense systems (1,015 teams)
 
-## Academic & Practical Projects
+**TryHackMe “It’s Downtime” Blue Team CTF** – Team Event | *October 2026*
+- Placed 188th of 1,627 teams across SOC Simulator, Tabletop Exercise, and Threat Hunting Simulator stages and five forensics challenges
+- Analyzed Sysmon/PowerShell event logs (evtx_dump, jq), a phishing email with its packet capture, a memory image (Volatility 3, Ghidra), and a ransomware-affected Linux disk image (Sleuth Kit, Python)
 
-- **Concurrent Syslog Analytics Server ("Mini-Splunk"):** Constructed a high-throughput, multi-threaded server for real-time syslog ingestion and log analysis
-- **SAM Python Parser:** Programmed a forensic parser to decode Windows SAM registry hives for account auditing
-- **USB RegParse:** Developed a forensic parser to extract Windows USB registry artifacts for device history tracking
+**Magnet Virtual Summit 2026 Capture the Flag** | *February 2026*
+- Solved digital forensics challenges across disk and memory captures and cryptography
+
+## Projects & Research
+
+- **F-Max and I-Max: Distributed Feature and Instance Optimization for Phishing URL Detection:** Co-developed F-Max, a distributed Forward Feature Selection system that reduced dataset dimensionality by 72% while retaining 93.65% accuracy with a 5-feature subset
+- **Concurrent Syslog Analytics Server (“Mini-Splunk”):** Constructed a high-throughput, multi-threaded server for real-time syslog ingestion and log analysis
+- **SAM Python Parser & USB RegParse:** Programmed forensic parsers that decode Windows SAM registry hives for account auditing and extract USB registry artifacts for device history tracking
+- **MSME Cybersecurity Risk Assessment (CYBRISK):** Conducted risk-assessment interviews with a hotel and a catering business and documented impact-assessment findings for non-technical stakeholders
+- **Threat Model – Coffee Ordering Web App:** Modeling data flows and trust boundaries of a Node.js/MongoDB app with four user roles in OWASP Threat Dragon
 - **Broadcast & Multicast Traffic Monitor:** Developed a raw-socket network monitor to capture and decode broadcast and multicast traffic
-- **Voice over IP (VoIP) Peer-to-Peer Audio Communication System:** Built a custom Python VoIP system with SIP/SDP signaling, RTP streaming, and RTCP telemetry
-- **Magnet Virtual Summit 2026 Capture the Flag:** Solved digital forensics CTF challenges across disk and memory captures and cryptography
-- **F-Max and I-Max: Distributed Feature and Instance Optimization for Phishing URL Detection:** Developed F-Max, a distributed Forward Feature Selection system that reduced dataset dimensionality by 72% while retaining 93.65% classification accuracy using a 5-feature subset
+- **VoIP Peer-to-Peer Audio Communication System:** Built a custom Python VoIP system with SIP/SDP signaling, RTP streaming, and RTCP telemetry
 
-## Skills & Interests
+## Leadership & Organizations
 
-- **Technical:** C, Java, Python, Bash, Assembly; HTML, CSS, JavaScript, Handlebars; MySQL, MongoDB
-- **Tools:** Git, Wireshark, VMware Workstation, Visual Studio Code, PyCharm, Dev-C++, Arduino IDE, Splunk Enterprise
-- **Operating Systems:** Windows, Linux
-- **Languages:** English, Filipino
+**Information Security Organization (ISO)** – De La Salle University | *November 2025 – Present*\
+Officer for Research & Training (Oct 2026 – Present); Officer for Finance (Nov 2025 – Oct 2026)
+
+**Google Developer Groups on Campus** – De La Salle University | *October 2026 – Present*\
+Officer for Finance
+
+## Certifications & Interests
+
+- **Certification:** Google Cybersecurity Professional Certificate | Coursera, 2026
+- **Language:** English, Filipino
 - **Interests:** Cybersecurity (Blue Teaming, SOC), Networking, Machine Learning, Going to the Gym, Gaming
-
-## Certifications
-
-- **Google Cybersecurity Professional Certificate** | Coursera, 2026
