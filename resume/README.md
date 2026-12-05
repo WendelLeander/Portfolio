@@ -7,7 +7,7 @@
 
 ## Professional Summary
 
-Computer Science undergraduate majoring in Network and Information Security at De La Salle University, with hands-on blue-team experience from international CTF competitions (SOC simulation, threat hunting, OSINT, and log, memory, network, and disk forensics) and academic security projects in log analysis, forensic tooling, and phishing detection research. Officer of the DLSU Information Security Organization. Seeking an IT or cybersecurity internship, particularly in SOC and blue-team roles.
+Computer Science undergraduate majoring in Network and Information Security at De La Salle University, with hands-on blue-team experience from international CTF competitions (SOC simulation, threat hunting, OSINT, and log, memory, network, and disk forensics) and academic projects in security tooling, multi-threaded network applications, distributed systems, and phishing detection research. Officer of the DLSU Information Security Organization. Seeking an IT or cybersecurity internship, particularly in SOC and blue-team roles, and open to AI engineering and cloud computing roles.
 
 ## Education
 
@@ -22,6 +22,7 @@ Bachelor of Science in Computer Science, Major in Network and Information Securi
 - **Digital Forensics:** Volatility 3, Sleuth Kit, Ghidra, Speakeasy, YARA, Windows registry forensics, mobile and file forensics
 - **Networking:** Wireshark, packet capture analysis, TCP/IP, UDP, ICMP, SIP/RTP, raw sockets, VMware Workstation
 - **Risk & Threat Modeling:** OWASP Threat Dragon, data-flow and trust-boundary modeling, MSME risk assessment
+- **Cloud Computing:** AWS (EC2, S3, IAM), shared responsibility model, cloud concepts and fundamentals
 - **Programming:** Python, C, Java, Bash, Assembly, JavaScript, HTML, CSS; MySQL, MongoDB; Git; Windows, Linux
 
 ## CTF Competitions
@@ -42,7 +43,6 @@ Bachelor of Science in Computer Science, Major in Network and Information Securi
 - **Concurrent Syslog Analytics Server (“Mini-Splunk”):** Constructed a high-throughput, multi-threaded server for real-time syslog ingestion and log analysis
 - **SAM Python Parser & USB RegParse:** Programmed forensic parsers that decode Windows SAM registry hives for account auditing and extract USB registry artifacts for device history tracking
 - **MSME Cybersecurity Risk Assessment (CYBRISK):** Conducted risk-assessment interviews with a hotel and a catering business and documented impact-assessment findings for non-technical stakeholders
-- **Threat Model – Coffee Ordering Web App:** Modeling data flows and trust boundaries of a Node.js/MongoDB app with four user roles in OWASP Threat Dragon
 - **Broadcast & Multicast Traffic Monitor:** Developed a raw-socket network monitor to capture and decode broadcast and multicast traffic
 - **VoIP Peer-to-Peer Audio Communication System:** Built a custom Python VoIP system with SIP/SDP signaling, RTP streaming, and RTCP telemetry
 
@@ -58,4 +58,4 @@ Officer for Finance
 
 - **Certification:** Google Cybersecurity Professional Certificate | Coursera, 2026
 - **Language:** English, Filipino
-- **Interests:** Cybersecurity (Blue Teaming, SOC), Networking, Machine Learning, Going to the Gym, Gaming
+- **Interests:** Cybersecurity (Blue Teaming, SOC), Networking, Machine Learning, Cloud Computing, Going to the Gym, Gaming
