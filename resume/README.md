@@ -56,6 +56,6 @@ Officer for Finance
 
 ## Certifications & Interests
 
-- **Certification:** Google Cybersecurity Professional Certificate | Coursera, 2026
+- **Certifications:** AWS Certified Cloud Practitioner (AWS, 2026); Google Cybersecurity Professional Certificate (Coursera, 2026)
 - **Language:** English, Filipino
 - **Interests:** Cybersecurity (Blue Teaming, SOC), Networking, Machine Learning, Cloud Computing, Going to the Gym, Gaming
