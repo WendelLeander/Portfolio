@@ -82,6 +82,8 @@ p{max-width:66ch;margin:0 0 1rem}
 .timeline li{position:relative}
 .timeline li::before{content:"";position:absolute;left:calc(-1.1rem - 6px);top:.5rem;width:10px;height:10px;border-radius:50%;background:var(--accent)}
 .timeline time{display:block;font-size:.85rem;color:var(--muted)}
+.certs li{display:flex;align-items:center;gap:1.1rem}
+.certs img{width:84px;height:84px;object-fit:contain;flex:none}
 footer{padding:2rem 0 0;color:var(--muted);font-size:.9rem}
 
 @media (max-width:860px){
@@ -129,7 +131,7 @@ footer{padding:2rem 0 0;color:var(--muted);font-size:.9rem}
       <h1>I investigate logs, packets, and registry artifacts.</h1>
       <p class="lead">I'm a 4th-year Computer Science student specializing in <strong>Network and Information Security</strong> at De La Salle University, Manila.</p>
       <p>My work centers on network programming, digital forensics, and phishing detection research. I've built a syslog analytics server, Windows registry forensic parsers, and a distributed feature-selection system for phishing URLs. I also compete in forensics CTFs.</p>
-      <p>I'm looking for an entry-level cybersecurity internship, especially in a SOC or Blue Team role, where I can turn careful analysis into faster detection.I am also open to AI engineering and cloud computing roles.</p>
+      <p>I'm looking for an entry-level cybersecurity internship, especially in a SOC or Blue Team role, where I can turn careful analysis into faster detection.</p>
       <a class="btn" href="#academic">See my work</a>
       <a class="btn alt" href="http://www.linkedin.com/in/wendel-walter-leander" rel="noopener">View LinkedIn profile</a>
     </div>
@@ -144,7 +146,7 @@ footer{padding:2rem 0 0;color:var(--muted);font-size:.9rem}
 
 <section id="resume">
   <h2>Resume</h2>
-  <p>My current resume covers education, projects, skills, and certifications.</p>
+  <p>My latest resume covers education, CTF competitions, projects, skills, and certifications (CompTIA Security+, AWS Certified Cloud Practitioner, and Google Cybersecurity Professional Certificate).</p>
   <a class="btn" href="resume/Wendel_Leander_Resume.pdf" download>Download latest resume (PDF)</a>
   <a class="btn alt" href="https://github.com/WendelLeander/Portfolio/tree/main/resume" rel="noopener">Open resume folder</a>
 </section>
@@ -273,10 +275,10 @@ footer{padding:2rem 0 0;color:var(--muted);font-size:.9rem}
 <section id="certifications">
   <h2>Certifications</h2>
   <p>Each credential can be verified through its issuer using the links below.</p>
-  <ul class="timeline">
-    <li><time>2026</time><h3>CompTIA Security+</h3>CompTIA<br><a href="https://www.credly.com/badges/dba545db-7130-449a-81d8-346815708c88" rel="noopener">Verify on Credly</a></li>
-    <li><time>2026</time><h3>AWS Certified Cloud Practitioner</h3>Amazon Web Services<br><a href="https://www.credly.com/badges/53c57299-f29c-43f6-ac40-bf6bbf5df8f7" rel="noopener">Verify on Credly</a></li>
-    <li><time>2026</time><h3>Google Cybersecurity Professional Certificate</h3>Coursera<br><a href="https://www.coursera.org/account/accomplishments/professional-cert/4QBTMQXM8YVO" rel="noopener">Verify on Coursera</a></li>
+  <ul class="timeline certs">
+    <li><img src="assets/images/certifications/comptia-security-plus.png" alt="CompTIA Security+ certified badge" width="84" height="84" loading="lazy"><div><time>2026</time><h3>CompTIA Security+</h3>CompTIA<br><a href="https://www.credly.com/badges/dba545db-7130-449a-81d8-346815708c88" rel="noopener">Verify on Credly</a></div></li>
+    <li><img src="assets/images/certifications/aws-cloud-practitioner.png" alt="AWS Certified Cloud Practitioner Foundational badge" width="84" height="84" loading="lazy"><div><time>2026</time><h3>AWS Certified Cloud Practitioner</h3>Amazon Web Services<br><a href="https://www.credly.com/badges/53c57299-f29c-43f6-ac40-bf6bbf5df8f7" rel="noopener">Verify on Credly</a></div></li>
+    <li><img src="assets/images/certifications/google-cybersecurity-certificate.png" alt="Google Cybersecurity Certificate badge" width="84" height="84" loading="lazy"><div><time>2026</time><h3>Google Cybersecurity Professional Certificate</h3>Coursera<br><a href="https://www.coursera.org/account/accomplishments/professional-cert/4QBTMQXM8YVO" rel="noopener">Verify on Coursera</a></div></li>
   </ul>
 </section>
 
