@@ -31,7 +31,7 @@ Bachelor of Science in Computer Science, Major in Network and Information Securi
 - Primarily solved OSINT challenges, along with mobile, network, and file forensics challenges, in a 48-hour international CTF simulating real-world attacks on energy, telecom, healthcare, finance, and defense systems (1,015 teams)
 
 **TryHackMe “It’s Downtime” Blue Team CTF** – Team Event | *October 2026*
-- Placed 188th of 1,627 teams across SOC Simulator, Tabletop Exercise, and Threat Hunting Simulator stages and five forensics challenges
+- Placed 188th of 1,627 teams across SOC Simulator, Tabletop, and Threat Hunting stages and five forensics challenges
 - Analyzed Sysmon/PowerShell event logs (evtx_dump, jq), a phishing email with its packet capture, a memory image (Volatility 3, Ghidra), and a ransomware-affected Linux disk image (Sleuth Kit, Python)
 
 **Magnet Virtual Summit 2026 Capture the Flag** | *February 2026*
@@ -39,12 +39,12 @@ Bachelor of Science in Computer Science, Major in Network and Information Securi
 
 ## Projects & Research
 
-- **F-Max and I-Max: Distributed Feature and Instance Optimization for Phishing URL Detection:** Co-developed F-Max, a distributed Forward Feature Selection system that reduced dataset dimensionality by 72% while retaining 93.65% accuracy with a 5-feature subset
-- **Concurrent Syslog Analytics Server (“Mini-Splunk”):** Constructed a high-throughput, multi-threaded server for real-time syslog ingestion and log analysis
+- **F-Max and I-Max: Distributed Feature and Instance Optimization for Phishing URL Detection:** Co-developed F-Max, a distributed Forward Feature Selection system that reduced dataset dimensionality by 72% while retaining 93.65% accuracy with 5 features
+- **Concurrent Syslog Analytics Server (“Mini-Splunk”):** Built a multi-threaded server for syslog ingestion and log analysis
 - **SAM Python Parser & USB RegParse:** Programmed forensic parsers that decode Windows SAM registry hives for account auditing and extract USB registry artifacts for device history tracking
 - **MSME Cybersecurity Risk Assessment (CYBRISK):** Conducted risk-assessment interviews with a hotel and a catering business and documented impact-assessment findings for non-technical stakeholders
-- **Broadcast & Multicast Traffic Monitor:** Developed a raw-socket network monitor to capture and decode broadcast and multicast traffic
-- **VoIP Peer-to-Peer Audio Communication System:** Built a custom Python VoIP system with SIP/SDP signaling, RTP streaming, and RTCP telemetry
+- **Broadcast & Multicast Traffic Monitor:** Built a raw-socket monitor to capture and decode broadcast and multicast traffic
+- **VoIP Peer-to-Peer Audio System:** Built a Python VoIP app with SIP/SDP signaling, RTP streaming, and RTCP telemetry
 
 ## Leadership & Organizations
 
@@ -56,6 +56,6 @@ Officer for Finance
 
 ## Certifications & Interests
 
-- **Certifications:** AWS Certified Cloud Practitioner (AWS, 2026); Google Cybersecurity Professional Certificate (Coursera, 2026)
+- **Certifications:** CompTIA Security+ (CompTIA, 2026); AWS Certified Cloud Practitioner (AWS, 2026); Google Cybersecurity Professional Certificate (Coursera, 2026)
 - **Language:** English, Filipino
 - **Interests:** Cybersecurity (Blue Teaming, SOC), Networking, Machine Learning, Cloud Computing, Going to the Gym, Gaming
