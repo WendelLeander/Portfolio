@@ -1,6 +1,6 @@
 # Wendel Walter A. Leander — Cybersecurity & SOC Analyst Portfolio
 
-> Practical Blue Team operations: SIEM labs, custom detection engineering mapped to MITRE ATT&CK, incident investigation write-ups, network traffic analysis, and verified certifications.
+> Practical Blue Team operations: SIEM labs, custom detection engineering mapped to MITRE ATT&CK, incident investigation write-ups, network traffic analysis, and verified certifications (CompTIA Security+, AWS Certified Cloud Practitioner, Google Cybersecurity Professional Certificate).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-wendel--walter--leander-0A66C2?logo=linkedin&logoColor=white)](http://www.linkedin.com/in/wendel-walter-leander)
 [![Email](https://img.shields.io/badge/Email-wendel__leander%40dlsu.edu.ph-D14836?logo=gmail&logoColor=white)](mailto:wendel_leander@dlsu.edu.ph)
@@ -109,17 +109,19 @@ Senior High School, STEM Strand · Graduated with Honors · Special Award in Sci
 
 ## Certifications
 
-| Certification | Issuer | Year |
-| --- | --- | --- |
-| Google Cybersecurity Professional Certificate | Coursera | 2026 |
+| Certification | Issuer | Year | Verify |
+| --- | --- | --- | --- |
+| CompTIA Security+ | CompTIA | 2026 | [Verify on Credly](https://www.credly.com/badges/dba545db-7130-449a-81d8-346815708c88) |
+| AWS Certified Cloud Practitioner | Amazon Web Services | 2026 | [Verify on Credly](https://www.credly.com/badges/53c57299-f29c-43f6-ac40-bf6bbf5df8f7) |
+| Google Cybersecurity Professional Certificate | Coursera | 2026 | [Verify on Coursera](https://www.coursera.org/account/accomplishments/professional-cert/4QBTMQXM8YVO) |
 
-Credentials are available in [`certifications/`](certifications).
+Copies of the certificates are also available in [`certifications/`](certifications).
 
 ---
 
 ## Resume
 
-📄 See the [`resume/`](resume) folder for the latest version.
+📄 [**Download the latest resume (PDF)**](resume/Wendel_Leander_Resume.pdf) · [Markdown version](resume/README.md)
 
 ---
 
